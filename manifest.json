@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Copy title Redmine",
+  "version": "0.1",
+  "description": "Add copy button next to the title Redmine",
+  "permissions": ["clipboardWrite"],
+  "content_scripts": [
+    {
+      "matches": ["https://*/*", "http://*/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}

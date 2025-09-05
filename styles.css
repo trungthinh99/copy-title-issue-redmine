@@ -1,0 +1,18 @@
+.copy-btn {
+  padding: 4px 8px;
+  font-size: 12px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #f1f1f1;
+  transition: 0.2s;
+}
+.copy-btn:hover {
+  background: #ddd;
+}
+
+.outer-copy-btn {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
